@@ -1,4 +1,4 @@
-import WindowWrapper from "#hoc/windowWrapper.jsx";
+import WindowWrapper from "#hoc/WindowWrapper.jsx";
 import {socials} from "#constants/index.js";
 import {WindowControls} from "#components";
 

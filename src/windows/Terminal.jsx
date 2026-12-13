@@ -1,4 +1,4 @@
-import WindowWrapper from "#hoc/windowWrapper.jsx";
+import WindowWrapper from "#hoc/WindowWrapper.jsx";
 import {techStack} from "#constants/index.js";
 import {Check} from "lucide-react";
 import { Flag } from "lucide-react";

@@ -1,5 +1,5 @@
 import {WindowControls} from "#components/index.js";
-import WindowWrapper from "#hoc/windowWrapper.jsx";
+import WindowWrapper from "#hoc/WindowWrapper.jsx";
 import useWindowStore from "#store/window.js";
 
 const Text = () => {

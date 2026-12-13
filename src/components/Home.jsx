@@ -29,8 +29,14 @@ const Home = () => {
 
                 onClick={() => handleOpenProjectFinder(project)}
             >
-                <img src="images/folder.png" alt={project.name} />
-                <p>{project.name}</p>
+                <img
+                    src="images/folder.png"
+                    alt={project.name}
+                    className="w-[100px] h-[100px] object-contain"
+                />
+                <p className="text-sm font-medium text-white [text-shadow:0_2px_4px_black]">
+                    {project.name}
+                </p>
             </li>
             ))}
         </ul>

@@ -1,16 +1,89 @@
-# React + Vite
+# macOS-Inspired Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive developer portfolio inspired by the macOS desktop experience. Built to showcase my software engineering projects, technical skills, and professional experience through a dynamic, desktop-style interface.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Portfolio-black?style=for-the-badge)](https://antoine23y.github.io/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Interactive macOS-inspired desktop environment
+- Draggable application windows
+- Interactive application dock
+- Dynamic window focus and stacking order
+- Smooth animations and transitions
+- Centralized window state management
+- Reusable window components
+- Integrated project and resume showcases
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Architecture
+
+The application uses a component-based architecture with
+centralized state management to recreate desktop-style
+interactions within a web browser.
+
+- **React:** Reusable UI components and application structure
+- **Zustand:** Window visibility, focus, and stacking order
+- **GSAP:** Animations and interactive transitions
+- **Tailwind CSS:** Styling and interface design
+- **Vite:** Development environment and production builds
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Antoine23y/antoine23y.github.io.git
+cd antoine23y.github.io
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+## Engineering Highlights
+
+- Implemented a desktop-style window management system
+  using centralized application state.
+- Developed reusable components to support multiple
+  interactive application windows.
+- Integrated animation and drag interactions to create
+  a cohesive desktop experience.
+- Designed an alternative to traditional static
+  developer portfolios.
+
+## Live Website
+
+**https://antoine23y.github.io/**
+
+## Author
+
+**Antoine Youssef**
+
+Computer Science — Wilfrid Laurier University
+
+- [LinkedIn](https://www.linkedin.com/in/antoine-youssef/)
+- [GitHub](https://github.com/Antoine23y)
